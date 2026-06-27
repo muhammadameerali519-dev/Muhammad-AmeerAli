@@ -103,13 +103,7 @@ export default function ChefDragonChat() {
             {/* Glowing Golden Ring Decoration */}
             <div className="absolute inset-0 rounded-full bg-[#dfac4c]/10 blur-md"></div>
             
-            {/* Crown of Fire Indicator */}
-            <motion.div 
-              animate={{ rotate: 360 }}
-              transition={{ repeat: Infinity, duration: 25, ease: 'linear' }}
-              className="absolute h-10 w-10 rounded-full border border-dashed border-[#dfac4c]/30"
-            ></motion.div>
-            
+            {/* Chef Hat Icon */}
             <ChefHat className="relative h-7 w-7 text-[#dfac4c] group-hover:text-yellow-400" />
             <span className="absolute -top-1 -right-1 flex h-4 w-4">
               <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-yellow-400 opacity-75"></span>

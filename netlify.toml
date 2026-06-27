@@ -1,0 +1,23 @@
+# netlify.toml - Configuration for Picking Chinese Food on Netlify
+
+[build]
+  # Commands to clean and build the React SPA static production assets
+  command = "npm run build"
+  publish = "dist"
+
+# Handling Single Page Application (SPA) routing redirects
+# This prevents 404 errors when users refresh deep URLs or access specific routes
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+# Security and cache headers for ultimate luxury performance
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-XSS-Protection = "1; mode=block"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "no-referrer"
+    Strict-Transport-Security = "max-age=31536000; includeSubDomains"
